@@ -1,0 +1,9 @@
+0 Call Me
+1 Dislike
+2 Fist
+3 Good Job
+4 Loser
+5 OK
+6 Palm
+7 Peace
+8 Winner
